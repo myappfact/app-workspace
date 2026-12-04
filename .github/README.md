@@ -5,7 +5,7 @@ installer sur votre poste : Node 22, Docker, la commande `mf`, Claude Code et so
 
 ## Démarrer
 
-1. Sur la plateforme (https://maf.m42.be), dans l'application « Développement d'App » : réserver votre préfixe d'éditeur et
+1. Sur votre plateforme My App Factory, dans l'application « Développement d'App » : réserver votre préfixe d'éditeur et
    créer un jeton personnel.
 2. **Code → Codespaces → Create codespace** (ou le bouton « Ouvrir dans Codespaces » de « Premiers pas »). GitHub propose
    le secret `MF_DEV_TOKEN` : y coller le jeton. Il reste dans vos secrets Codespaces, jamais dans un fichier.
