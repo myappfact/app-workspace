@@ -9,8 +9,7 @@
   },
   "secrets": {
     "MF_DEV_TOKEN": {
-      "description": "Jeton personnel mfdev_… de votre bac à sable (application « Développement d'App », rubrique Jetons). Lu par la commande mf, jamais écrit dans un fichier.",
-      "documentationUrl": "https://maf.m42.be/a/mf.dev"
+      "description": "Jeton personnel mfdev_… de votre bac à sable (application « Développement d'App », rubrique Jetons). Lu par la commande mf, jamais écrit dans un fichier."
     }
   },
   "forwardPorts": [
