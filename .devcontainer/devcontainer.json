@@ -1,0 +1,42 @@
+{
+  "name": "Espace My App Factory",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:5.2.7-22-bookworm",
+  "features": {
+    "ghcr.io/devcontainers/features/docker-in-docker:4.1.3": {}
+  },
+  "containerEnv": {
+    "MF_DEV_URL": "https://maf.m42.be"
+  },
+  "secrets": {
+    "MF_DEV_TOKEN": {
+      "description": "Jeton personnel mfdev_… de votre bac à sable (application « Développement d'App », rubrique Jetons). Lu par la commande mf, jamais écrit dans un fichier.",
+      "documentationUrl": "https://maf.m42.be/a/mf.dev"
+    }
+  },
+  "forwardPorts": [
+    5190
+  ],
+  "portsAttributes": {
+    "5190": {
+      "label": "Écran de l'app (npm run dev, mf dev ui)",
+      "onAutoForward": "silent"
+    },
+    "5191": {
+      "label": "Backend local (npm run serveur:dev)",
+      "onAutoForward": "ignore"
+    }
+  },
+  "postCreateCommand": "npm install -g --no-audit --no-fund @myappfactory/cli@0.4.0 @anthropic-ai/claude-code@2.1.332 && { claude plugin marketplace add \"$(npm root -g)/@myappfactory/cli/dist/claude\" && claude plugin install myappfactory@myappfactory || echo 'Plugin Claude Code non installé : lancer mf dev claude'; } && if [ -f package.json ]; then npm install --no-audit --no-fund; fi",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "anthropic.claude-code"
+      ]
+    },
+    "codespaces": {
+      "openFiles": [
+        ".github/README.md"
+      ]
+    }
+  }
+}
